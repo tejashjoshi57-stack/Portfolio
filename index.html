@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tejash Joshi — UI/UX Designer</title>
+  <meta name="description" content="Portfolio and Resume of Tejash Joshi, a B.Des UI/UX student at DIT University passionate about design and creativity."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <span class="nav-logo">TJ.</span>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle dark/light mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <!-- Particle canvas background -->
+    <canvas id="heroCanvas"></canvas>
+    <!-- Cursor glow orb -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-tag" data-anim>B.Des · UI/UX Design</p>
+        <h1 class="hero-name" data-anim>
+          Tejash<br/><span>Joshi</span>
+        </h1>
+        <!-- Typewriter line -->
+        <p class="hero-typewriter" data-anim>
+          I&nbsp;<span id="typewriterVerb">design</span>&nbsp;<span id="typewriterNoun" class="tw-highlight">user experiences</span><span class="tw-cursor">|</span>
+        </p>
+        <p class="hero-bio" data-anim>
+          A design student at DIT University who loves turning ideas into
+          clean, purposeful visual experiences. Curious explorer, visual thinker,
+          and always chasing the next interesting thing.
+        </p>
+        <div class="hero-meta" data-anim>
+          <span>📍 DIT University</span>
+          <span>📞 <a href="tel:7017826466">7017826466</a></span>
+          <span>✉️ <a href="mailto:tejashjoshi57@gmail.com">tejashjoshi57@gmail.com</a></span>
+        </div>
+        <div class="hero-btns" data-anim>
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-outline">Say Hello</a>
+        </div>
+      </div>
+
+      <!-- Tilt-reactive image -->
+      <div class="hero-image-wrap" id="heroTilt" data-anim>
+        <div class="hero-image-glow"></div>
+        <div class="hero-image-ring"></div>
+        <img src="Images/My_image.jpeg" alt="Tejash Joshi" class="hero-image"/>
+        <!-- Orbiting dot -->
+        <div class="hero-orbit">
+          <div class="orbit-dot"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT / EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <h3>Bachelor of Design — UI/UX</h3>
+          <p class="edu-college">DIT University</p>
+          <p class="edu-note">Currently enrolled · Building a foundation in visual design, user research, and interaction principles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills & Interests</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h4>Design</h4>
+          <ul>
+            <li>UI/UX Design</li>
+            <li>Typography & Layout</li>
+            <li>Elements of Design</li>
+            <li>Sketching & Illustration</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🧠</div>
+          <h4>UX Thinking</h4>
+          <ul>
+            <li>Laws of UX</li>
+            <li>Product Analysis</li>
+            <li>User Research Basics</li>
+            <li>Design Critique</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎬</div>
+          <h4>Interests</h4>
+          <ul>
+            <li>Video Editing</li>
+            <li>Sports</li>
+            <li>Sketching</li>
+            <li>Exploring New Things</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎵</div>
+          <h4>Hobbies</h4>
+          <ul>
+            <li>Listening to Music</li>
+            <li>Sketching</li>
+            <li>Video Editing</li>
+            <li>Sports & Fitness</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Semester 1 design explorations — from fundamentals to UX thinking.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card" id="proj-1">
+          <div class="project-img-wrap">
+            <img src="Images/Typography and layout.jpg" alt="Typography and Layout project"/>
+            <div class="project-overlay">
+              <span class="overlay-tag">Typography · Layout</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="proj-number">01</span>
+            <h3>Typography &amp; Layout</h3>
+            <p>Exploring typefaces, hierarchy, grid systems, and the craft of arranging text and visuals for maximum readability and aesthetic impact.</p>
+            <div class="proj-tags">
+              <span>Typography</span>
+              <span>Grid</span>
+              <span>Hierarchy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-2">
+          <div class="project-img-wrap">
+            <img src="Images/Elements of design.jpg" alt="Elements of Design project"/>
+            <div class="project-overlay">
+              <span class="overlay-tag">Fundamentals</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="proj-number">02</span>
+            <h3>Elements of Design</h3>
+            <p>Studying the core building blocks of visual communication — line, shape, color, texture, space — and how they interact to create meaning.</p>
+            <div class="proj-tags">
+              <span>Color</span>
+              <span>Shape</span>
+              <span>Space</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-3">
+          <div class="project-img-wrap">
+            <img src="Images/Sketching and drawing.jpg" alt="Sketching and Drawing project"/>
+            <div class="project-overlay">
+              <span class="overlay-tag">Illustration · Ideation</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="proj-number">03</span>
+            <h3>Sketching &amp; Drawing</h3>
+            <p>Hand-drawn ideation and illustration work — from quick thumbnail sketches to refined drawings that communicate design concepts clearly.</p>
+            <div class="proj-tags">
+              <span>Sketching</span>
+              <span>Ideation</span>
+              <span>Illustration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card project-featured" id="proj-4">
+          <div class="project-img-wrap">
+            <img src="Images/Portfolio sem 1 - Product analysis and laws of ux.jpg" alt="Portfolio Sem 1 - Product Analysis and Laws of UX"/>
+            <div class="project-overlay">
+              <span class="overlay-tag">UX Research · Analysis</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="proj-number">04</span>
+            <h3>Portfolio Sem 1 — Product Analysis &amp; Laws of UX</h3>
+            <p>A comprehensive semester portfolio blending product analysis with the foundational laws of UX — Hick's Law, Fitts's Law, Jakob's Law and more — to evaluate and improve real-world digital products.</p>
+            <div class="proj-tags">
+              <span>Product Analysis</span>
+              <span>Laws of UX</span>
+              <span>Research</span>
+              <span>Portfolio</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark" id="contact">
+    <div class="container contact-wrap">
+      <h2 class="section-title">Say Hello</h2>
+      <p class="section-sub">Open for collaborations, feedback, or just a good conversation about design.</p>
+      <div class="contact-cards">
+        <a href="mailto:tejashjoshi57@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <p class="contact-label">Email</p>
+            <p class="contact-value">tejashjoshi57@gmail.com</p>
+          </div>
+        </a>
+        <a href="tel:7017826466" class="contact-card">
+          <span class="contact-icon">📞</span>
+          <div>
+            <p class="contact-label">Phone</p>
+            <p class="contact-value">7017826466</p>
+          </div>
+        </a>
+        <div class="contact-card">
+          <span class="contact-icon">🎓</span>
+          <div>
+            <p class="contact-label">College</p>
+            <p class="contact-value">DIT University</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; built by <strong>Tejash Joshi</strong> · B.Des UI/UX · DIT University · 2024</p>
+  </footer>
+
+  <script>
+    /* ============================
+       0. THEME TOGGLE
+    ============================ */
+    const toggleBtn  = document.getElementById('themeToggle');
+    const html       = document.documentElement;
+
+    // Apply saved or system preference on load
+    const saved = localStorage.getItem('tj-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (saved === 'light' || (!saved && !prefersDark)) {
+      html.setAttribute('data-theme', 'light');
+      toggleBtn.textContent = '☀️';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      const isLight = html.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        html.removeAttribute('data-theme');
+        toggleBtn.textContent = '🌙';
+        localStorage.setItem('tj-theme', 'dark');
+      } else {
+        html.setAttribute('data-theme', 'light');
+        toggleBtn.textContent = '☀️';
+        localStorage.setItem('tj-theme', 'light');
+      }
+    });
+
+    /* ============================
+       1. NAV ACTIVE LINK
+    ============================ */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(l => l.classList.remove('active'));
+          const link = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+          if (link) link.classList.add('active');
+        }
+      });
+    }, { threshold: 0.4 });
+    sections.forEach(s => sectionObserver.observe(s));
+
+    /* ============================
+       2. CARD ENTRANCE ANIMATIONS
+    ============================ */
+    const cards = document.querySelectorAll('.project-card, .skill-card, .edu-card');
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          cardObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    cards.forEach(c => cardObserver.observe(c));
+
+    /* ============================
+       3. HERO ENTRANCE STAGGER
+    ============================ */
+    document.querySelectorAll('[data-anim]').forEach((el, i) => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = `opacity 0.7s ease ${i * 0.12}s, transform 0.7s ease ${i * 0.12}s`;
+      setTimeout(() => { el.style.opacity = '1'; el.style.transform = 'none'; }, 80);
+    });
+
+    /* ============================
+       4. TYPEWRITER EFFECT
+    ============================ */
+    const pairs = [
+      ['design', 'user experiences'],
+      ['sketch', 'bold ideas'],
+      ['explore', 'new possibilities'],
+      ['build', 'clean interfaces'],
+      ['love', 'good typography'],
+    ];
+    let pairIdx = 0, charIdx = 0, deleting = false;
+    const verbEl = document.getElementById('typewriterVerb');
+    const nounEl = document.getElementById('typewriterNoun');
+
+    function typeStep() {
+      const [verb, noun] = pairs[pairIdx];
+      const full = noun;
+      if (!deleting) {
+        nounEl.textContent = full.slice(0, charIdx + 1);
+        verbEl.textContent = verb;
+        charIdx++;
+        if (charIdx === full.length) { deleting = true; setTimeout(typeStep, 1600); return; }
+      } else {
+        nounEl.textContent = full.slice(0, charIdx - 1);
+        charIdx--;
+        if (charIdx === 0) {
+          deleting = false;
+          pairIdx = (pairIdx + 1) % pairs.length;
+          setTimeout(typeStep, 400); return;
+        }
+      }
+      setTimeout(typeStep, deleting ? 45 : 80);
+    }
+    setTimeout(typeStep, 1000);
+
+    /* ============================
+       5. CANVAS PARTICLE BACKGROUND
+    ============================ */
+    const canvas = document.getElementById('heroCanvas');
+    const ctx = canvas.getContext('2d');
+    let W, H, particles = [];
+
+    function resizeCanvas() {
+      W = canvas.width  = canvas.offsetWidth;
+      H = canvas.height = canvas.offsetHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    // Helper: get accent color from CSS variable for theme-awareness
+    function accentRgb() {
+      return getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#6c63ff';
+    }
+
+    class Particle {
+      constructor() { this.reset(); }
+      reset() {
+        this.x  = Math.random() * W;
+        this.y  = Math.random() * H;
+        this.vx = (Math.random() - 0.5) * 0.35;
+        this.vy = (Math.random() - 0.5) * 0.35;
+        this.r  = Math.random() * 1.5 + 0.5;
+        this.a  = Math.random() * 0.5 + 0.15;
+      }
+      update() {
+        this.x += this.vx; this.y += this.vy;
+        if (this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.reset();
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        ctx.fillStyle = accentRgb();
+        ctx.globalAlpha = this.a;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+    }
+
+    for (let i = 0; i < 80; i++) particles.push(new Particle());
+
+    function connectParticles() {
+      const color = accentRgb();
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx*dx + dy*dy);
+          if (dist < 110) {
+            ctx.beginPath();
+            ctx.strokeStyle = color;
+            ctx.globalAlpha = 0.12 * (1 - dist/110);
+            ctx.lineWidth = 0.6;
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+          }
+        }
+      }
+    }
+
+    function animCanvas() {
+      ctx.clearRect(0, 0, W, H);
+      particles.forEach(p => { p.update(); p.draw(); });
+      connectParticles();
+      requestAnimationFrame(animCanvas);
+    }
+    animCanvas();
+
+    /* ============================
+       6. CURSOR GLOW ORB
+    ============================ */
+    const glow = document.getElementById('cursorGlow');
+    const hero = document.querySelector('.hero');
+    let glowX = 0, glowY = 0, mouseX = 0, mouseY = 0;
+
+    hero.addEventListener('mousemove', e => {
+      const r = hero.getBoundingClientRect();
+      mouseX = e.clientX - r.left;
+      mouseY = e.clientY - r.top;
+    });
+
+    (function moveGlow() {
+      glowX += (mouseX - glowX) * 0.08;
+      glowY += (mouseY - glowY) * 0.08;
+      glow.style.transform = `translate(${glowX - 200}px, ${glowY - 200}px)`;
+      requestAnimationFrame(moveGlow);
+    })();
+
+    /* ============================
+       7. IMAGE TILT PARALLAX
+    ============================ */
+    const tiltEl = document.getElementById('heroTilt');
+    let tx = 0, ty = 0, targetTX = 0, targetTY = 0;
+
+    document.addEventListener('mousemove', e => {
+      const cx = window.innerWidth  / 2;
+      const cy = window.innerHeight / 2;
+      targetTX = (e.clientX - cx) / cx * 12;
+      targetTY = (e.clientY - cy) / cy * -12;
+    });
+
+    document.addEventListener('mouseleave', () => { targetTX = 0; targetTY = 0; });
+
+    (function tiltLoop() {
+      tx += (targetTX - tx) * 0.07;
+      ty += (targetTY - ty) * 0.07;
+      if (tiltEl) tiltEl.style.transform = `perspective(600px) rotateY(${tx}deg) rotateX(${ty}deg)`;
+      requestAnimationFrame(tiltLoop);
+    })();
+  </script>
+
+</body>
+</html>
